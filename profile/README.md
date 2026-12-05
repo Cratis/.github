@@ -5,13 +5,13 @@
 **At a glance**
 
 <!-- org-stats:start -->
-Last 7 days: **279 releases** (115 with new features, 160 with fixes, 4 with breaking changes), **553 merged pull requests**, **274 issues closed** · **122-day** release streak.
+Last 7 days: **318 releases** (141 with new features, 173 with fixes, 4 with breaking changes), **597 merged pull requests**, **305 issues closed** · **123-day** release streak.
 
-Last 365 days: **5,562 releases**, **10,488 merged pull requests** and **8,179 issues closed** across **63 public repositories**.
+Last 365 days: **5,612 releases**, **10,536 merged pull requests** and **8,221 issues closed** across **64 public repositories**.
 
-From pull request opened to released: median **30 minutes** (90% within 2 days) · Busiest day on record: **121 releases** on 16 October 2026.
+From pull request opened to released: median **28 minutes** (90% within 2 days) · Busiest day on record: **121 releases** on 16 October 2026.
 
-Most releases this week: [DirectPublic](https://github.com/Cratis/DirectPublic) 62 · [cli](https://github.com/Cratis/cli) 46 · [Chronicle](https://github.com/Cratis/Chronicle) 40
+Most releases this week: [DirectPublic](https://github.com/Cratis/DirectPublic) 68 · [Chronicle](https://github.com/Cratis/Chronicle) 46 · [cli](https://github.com/Cratis/cli) 43
 
 ![Daily releases over the last 53 weeks](https://raw.githubusercontent.com/Cratis/.github/main/stats/release-calendar.svg)
 <!-- org-stats:end -->
