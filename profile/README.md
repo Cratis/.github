@@ -24,7 +24,7 @@ Most releases this week: [Chronicle](https://github.com/Cratis/Chronicle) 76 · 
 
 Join us on [Discord](https://discord.gg/kt4AMpV8WV) to ask questions and get help from the Cratis team and other developers, discuss design before opening a proposal, and follow release news.
 
-At the center is [**Chronicle**](https://github.com/Cratis/Chronicle), an event-sourcing database and processing runtime with a first-class .NET SDK and additional TypeScript, Kotlin/Java (JVM), and Elixir clients — with a Python client coming soon — plus pluggable storage-provider implementations including MongoDB (default), PostgreSQL, SQL Server, and SQLite. Around Chronicle, Cratis provides [Arc](https://github.com/Cratis/Arc), an opinionated CQRS framework for ASP.NET Core that works with or without event sourcing; [Components](https://github.com/Cratis/Components) for React; the [CLI](https://github.com/Cratis/cli) and Workbench inspection surfaces; an experimental model-first layer; and supporting libraries and tools. Everything Cratis publishes today is MIT licensed and free to use.
+At the center is [**Chronicle**](https://github.com/Cratis/Chronicle), an event-sourcing database and processing runtime with a first-class .NET SDK and additional TypeScript, Kotlin/Java (JVM), Python, and Elixir clients, plus pluggable storage-provider implementations including MongoDB (default), PostgreSQL, SQL Server, and SQLite. Around Chronicle, Cratis provides [Arc](https://github.com/Cratis/Arc), an opinionated CQRS framework, available for .NET, TypeScript, Kotlin/Java, Go, Python, and Elixir, that works with or without event sourcing; [Components](https://github.com/Cratis/Components) for React; the [CLI](https://github.com/Cratis/cli) and Workbench inspection surfaces; an experimental model-first layer; and supporting libraries and tools. Everything Cratis publishes today is MIT licensed and free to use.
 
 Cratis is built on a simple conviction: event sourcing is worth it for almost any system that deals with information and business flows — and it should never feel exotic. Everything here is designed to make event sourcing look and feel like idiomatic code in your language, familiar even if you have never event-sourced before, with less friction and boilerplate and a focus on productivity, quality, and reliability. And it is deliberately simple: one ecosystem with the tools a team needs — AI-friendly by design, with free [AI skills](https://github.com/Cratis/AI) for building with the stack.
 
@@ -42,7 +42,7 @@ Engineering writing lives on the blog at [https://blog.cratis.io](https://blog.c
 | [TypeScript](https://github.com/Cratis/Chronicle.TypeScript) | Event sourcing for TypeScript and Node.js — the idiomatic client for Chronicle. |
 | [Kotlin/Java](https://github.com/Cratis/Chronicle.Kotlin) | Event sourcing for Kotlin and Java (JVM), with a Spring Boot starter and a testing library. |
 | [Elixir](https://github.com/Cratis/Chronicle.Elixir) | Event sourcing for Elixir, with transactions, optimistic concurrency, and webhooks. |
-| [Python](https://github.com/Cratis/Chronicle.Python) | Coming soon — pre-alpha, not yet published. |
+| [Python](https://github.com/Cratis/Chronicle.Python) | Experimental, async-first Python client — events as dataclasses, reducers, projections, and reactors. Installs from GitHub; not on PyPI yet. |
 | [MCP server](https://github.com/Cratis/Chronicle.Mcp) | Connects AI agents to a running Chronicle — works regardless of client language. |
 
 ### Application layer
@@ -51,10 +51,10 @@ Engineering writing lives on the blog at [https://blog.cratis.io](https://blog.c
 | ------- | ---------- |
 | [Arc for .NET](https://github.com/Cratis/Arc) | Opinionated CQRS framework for ASP.NET Core — commands, queries, validation, authorization, and TypeScript proxy generation. Works without event sourcing; Chronicle integration is optional. [Docs](https://www.cratis.io/arc/) |
 | [Arc for TypeScript](https://github.com/Cratis/Arc.TypeScript) | Server core with Express, Fastify and Hono adapters, a source-based client generator, and Chronicle integration. Stable 1.0.0, published to npm, with bounded parity with Arc on .NET. |
-| [Arc for Kotlin/Java (JVM)](https://github.com/Cratis/Arc.Kotlin) | Arc for the JVM, published to Maven Central. |
-| [Arc for Go](https://github.com/Cratis/Arc.Go) | Experimental v0 — APIs may change between minor releases. |
-| [Arc for Python](https://github.com/Cratis/Arc.Python) | Source preview — installs from GitHub, not yet on PyPI. |
-| [Arc for Elixir](https://github.com/Cratis/Arc.Elixir) | Source preview — the API may still change. |
+| [Arc for Kotlin/Java (JVM)](https://github.com/Cratis/Arc.Kotlin) | The JVM implementation for Spring Boot — compile-time model-bound commands and queries, generated TypeScript clients, OpenAPI, and in-process test support. Published to Maven Central, with parity tracked row by row. |
+| [Arc for Go](https://github.com/Cratis/Arc.Go) | Arc's application-building approach for Go. Experimental v0 — APIs may change between minor releases. |
+| [Arc for Python](https://github.com/Cratis/Arc.Python) | Python implementation of the Arc contract, with generated TypeScript clients. Source preview — installs from GitHub, not yet on PyPI. |
+| [Arc for Elixir](https://github.com/Cratis/Arc.Elixir) | For Phoenix and Plug on Chronicle — model-bound commands and queries, validation, authorization, observable queries, and opt-in TypeScript proxies. Source preview — the API may still change. |
 | [Components](https://github.com/Cratis/Components) | React components for CQRS and event-sourced applications built with Arc — command dialogs, typed forms, and query-backed data tables. [Docs](https://www.cratis.io/components/) |
 
 ### Inspection and diagnosis
