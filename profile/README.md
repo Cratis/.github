@@ -42,7 +42,7 @@ Engineering writing lives on the blog at [https://blog.cratis.io](https://blog.c
 | [TypeScript](https://github.com/Cratis/Chronicle.TypeScript) | Event sourcing for TypeScript and Node.js — the idiomatic client for Chronicle. |
 | [Kotlin/Java](https://github.com/Cratis/Chronicle.Kotlin) | Event sourcing for Kotlin and Java (JVM), with a Spring Boot starter and a testing library. |
 | [Elixir](https://github.com/Cratis/Chronicle.Elixir) | Event sourcing for Elixir, with transactions, optimistic concurrency, and webhooks. |
-| [Python](https://github.com/Cratis/Chronicle.Python) | Experimental, async-first Python client — events as dataclasses, reducers, projections, and reactors. Installs from GitHub; not on PyPI yet. |
+| [Python](https://github.com/Cratis/Chronicle.Python) | Async-first Python client — events as dataclasses, reducers, projections, and reactors. Installs from GitHub; not on PyPI yet. |
 | [MCP server](https://github.com/Cratis/Chronicle.Mcp) | Connects AI agents to a running Chronicle — works regardless of client language. |
 
 ### Application layer
@@ -53,7 +53,7 @@ Engineering writing lives on the blog at [https://blog.cratis.io](https://blog.c
 | [Arc for TypeScript](https://github.com/Cratis/Arc.TypeScript) | Server core with Express, Fastify and Hono adapters, a source-based client generator, and Chronicle integration. Stable 1.0.0, published to npm, with bounded parity with Arc on .NET. |
 | [Arc for Kotlin/Java (JVM)](https://github.com/Cratis/Arc.Kotlin) | The JVM implementation for Spring Boot — compile-time model-bound commands and queries, generated TypeScript clients, OpenAPI, and in-process test support. Published to Maven Central, with parity tracked row by row. |
 | [Arc for Go](https://github.com/Cratis/Arc.Go) | Arc's application-building approach for Go. Experimental v0 — APIs may change between minor releases. |
-| [Arc for Python](https://github.com/Cratis/Arc.Python) | Python implementation of the Arc contract, with generated TypeScript clients. Source preview — installs from GitHub, not yet on PyPI. |
+| [Arc for Python](https://github.com/Cratis/Arc.Python) | Python implementation of the Arc contract, with generated TypeScript clients. Installs from GitHub; not on PyPI yet. |
 | [Arc for Elixir](https://github.com/Cratis/Arc.Elixir) | For Phoenix and Plug on Chronicle — model-bound commands and queries, validation, authorization, observable queries, and opt-in TypeScript proxies. Source preview — the API may still change. |
 | [Components](https://github.com/Cratis/Components) | React components for CQRS and event-sourced applications built with Arc — command dialogs, typed forms, and query-backed data tables. [Docs](https://www.cratis.io/components/) |
 
