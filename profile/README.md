@@ -49,7 +49,12 @@ Engineering writing lives on the blog at [https://blog.cratis.io](https://blog.c
 
 | Project | What it is |
 | ------- | ---------- |
-| [Arc](https://github.com/Cratis/Arc) | Opinionated CQRS framework for ASP.NET Core — commands, queries, validation, authorization, and TypeScript proxy generation. Works without event sourcing; Chronicle integration is optional. [Docs](https://www.cratis.io/arc/) |
+| [Arc for .NET](https://github.com/Cratis/Arc) | Opinionated CQRS framework for ASP.NET Core — commands, queries, validation, authorization, and TypeScript proxy generation. Works without event sourcing; Chronicle integration is optional. [Docs](https://www.cratis.io/arc/) |
+| [Arc for TypeScript](https://github.com/Cratis/Arc.TypeScript) | Server core with Express, Fastify and Hono adapters, a source-based client generator, and Chronicle integration. Stable 1.0.0, published to npm, with bounded parity with Arc on .NET. |
+| [Arc for Kotlin/Java (JVM)](https://github.com/Cratis/Arc.Kotlin) | Arc for the JVM, published to Maven Central. |
+| [Arc for Go](https://github.com/Cratis/Arc.Go) | Experimental v0 — APIs may change between minor releases. |
+| [Arc for Python](https://github.com/Cratis/Arc.Python) | Source preview — installs from GitHub, not yet on PyPI. |
+| [Arc for Elixir](https://github.com/Cratis/Arc.Elixir) | Source preview — the API may still change. |
 | [Components](https://github.com/Cratis/Components) | React components for CQRS and event-sourced applications built with Arc — command dialogs, typed forms, and query-backed data tables. [Docs](https://www.cratis.io/components/) |
 
 ### Inspection and diagnosis
