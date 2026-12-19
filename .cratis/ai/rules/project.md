@@ -1,3 +1,5 @@
+First, read the shared rules at `.cratis/ai/rules/general.md` from the repository root.
+
 # .github — project context
 
 The landing repository for the Cratis organization: the organization profile
