@@ -1,7 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 742 136" role="img" aria-labelledby="title description">
 <title id="title">Cratis daily releases</title>
 <desc id="description">53 weeks of daily releases. Weeks start Monday. Darker green means more releases.</desc>
-<rect x="0" y="70" width="11" height="11" rx="2" fill="#83cfa0"><title>2025-12-20: 1 releases — Arc 1</title></rect>
 <rect x="0" y="84" width="11" height="11" rx="2" fill="#88909633"><title>2025-12-21: 0 releases</title></rect>
 <rect x="14" y="0" width="11" height="11" rx="2" fill="#88909633"><title>2025-12-22: 0 releases</title></rect>
 <rect x="14" y="14" width="11" height="11" rx="2" fill="#45ac78"><title>2025-12-23: 3 releases — Arc 3</title></rect>
@@ -78,9 +77,9 @@
 <rect x="154" y="28" width="11" height="11" rx="2" fill="#88909633"><title>2026-03-04: 0 releases</title></rect>
 <rect x="154" y="42" width="11" height="11" rx="2" fill="#88909633"><title>2026-03-05: 0 releases</title></rect>
 <rect x="154" y="56" width="11" height="11" rx="2" fill="#83cfa0"><title>2026-03-06: 1 releases — Components 1</title></rect>
-<rect x="154" y="70" width="11" height="11" rx="2" fill="#45ac78"><title>2026-03-07: 5 releases — Templates 2, Arc 1, Chronicle 1 and 1 more repositories</title></rect>
+<rect x="154" y="70" width="11" height="11" rx="2" fill="#45ac78"><title>2026-03-07: 4 releases — Templates 2, Arc 1, Components 1</title></rect>
 <rect x="154" y="84" width="11" height="11" rx="2" fill="#45ac78"><title>2026-03-08: 4 releases — Arc 3, Fundamentals 1</title></rect>
-<rect x="168" y="0" width="11" height="11" rx="2" fill="#45ac78"><title>2026-03-09: 4 releases — Arc 2, Chronicle 2</title></rect>
+<rect x="168" y="0" width="11" height="11" rx="2" fill="#45ac78"><title>2026-03-09: 3 releases — Arc 2, Chronicle 1</title></rect>
 <rect x="168" y="14" width="11" height="11" rx="2" fill="#45ac78"><title>2026-03-10: 9 releases — Arc 4, Chronicle 3, Fundamentals 1 and 1 more repositories</title></rect>
 <rect x="168" y="28" width="11" height="11" rx="2" fill="#83cfa0"><title>2026-03-11: 2 releases — Arc 1, Chronicle 1</title></rect>
 <rect x="168" y="42" width="11" height="11" rx="2" fill="#83cfa0"><title>2026-03-12: 2 releases — AuthProxy 1, Chronicle 1</title></rect>
@@ -365,7 +364,8 @@
 <rect x="728" y="28" width="11" height="11" rx="2" fill="#248557"><title>2026-12-16: 35 releases — DirectPublic 10, Chronicle 6, Choreography 4 and 7 more repositories</title></rect>
 <rect x="728" y="42" width="11" height="11" rx="2" fill="#17623f"><title>2026-12-17: 121 releases — Arc 11, Chronicle.TypeScript 10, AI 8 and 26 more repositories</title></rect>
 <rect x="728" y="56" width="11" height="11" rx="2" fill="#248557"><title>2026-12-18: 20 releases — AI 2, Scene 2, Arc 1 and 15 more repositories</title></rect>
-<rect x="728" y="70" width="11" height="11" rx="2" fill="#45ac78"><title>2026-12-19: 8 releases — Showrunner 3, AI 1, Arc 1 and 3 more repositories</title></rect>
+<rect x="728" y="70" width="11" height="11" rx="2" fill="#17623f"><title>2026-12-19: 52 releases — DirectPublic 13, Showrunner 5, Screenplay 4 and 18 more repositories</title></rect>
+<rect x="728" y="84" width="11" height="11" rx="2" fill="#248557"><title>2026-12-20: 23 releases — Arc 3, DirectPublic 3, Chronicle.TypeScript 2 and 13 more repositories</title></rect>
 <g font-family="system-ui, sans-serif" font-size="10" fill="#808080"><text x="0" y="123">Daily releases · UTC · Monday–Sunday</text><text x="577" y="123">Less</text><text x="708" y="123">More</text></g>
 <rect x="609" y="113" width="11" height="11" rx="2" fill="#88909633"/>
 <rect x="627" y="113" width="11" height="11" rx="2" fill="#83cfa0"/>
