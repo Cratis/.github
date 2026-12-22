@@ -1,7 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 742 136" role="img" aria-labelledby="title description">
 <title id="title">Cratis daily releases</title>
 <desc id="description">53 weeks of daily releases. Weeks start Monday. Darker green means more releases.</desc>
-<rect x="0" y="0" width="11" height="11" rx="2" fill="#88909633"><title>2025-12-22: 0 releases</title></rect>
 <rect x="0" y="14" width="11" height="11" rx="2" fill="#45ac78"><title>2025-12-23: 3 releases — Arc 3</title></rect>
 <rect x="0" y="28" width="11" height="11" rx="2" fill="#88909633"><title>2025-12-24: 0 releases</title></rect>
 <rect x="0" y="42" width="11" height="11" rx="2" fill="#45ac78"><title>2025-12-25: 4 releases — Arc 4</title></rect>
@@ -80,15 +79,15 @@
 <rect x="140" y="84" width="11" height="11" rx="2" fill="#45ac78"><title>2026-03-08: 4 releases — Arc 3, Fundamentals 1</title></rect>
 <rect x="154" y="0" width="11" height="11" rx="2" fill="#83cfa0"><title>2026-03-09: 2 releases — Arc 2</title></rect>
 <rect x="154" y="14" width="11" height="11" rx="2" fill="#45ac78"><title>2026-03-10: 6 releases — Arc 4, Fundamentals 1, Templates 1</title></rect>
-<rect x="154" y="28" width="11" height="11" rx="2" fill="#83cfa0"><title>2026-03-11: 2 releases — Arc 1, Chronicle 1</title></rect>
-<rect x="154" y="42" width="11" height="11" rx="2" fill="#83cfa0"><title>2026-03-12: 2 releases — AuthProxy 1, Chronicle 1</title></rect>
+<rect x="154" y="28" width="11" height="11" rx="2" fill="#83cfa0"><title>2026-03-11: 1 releases — Arc 1</title></rect>
+<rect x="154" y="42" width="11" height="11" rx="2" fill="#83cfa0"><title>2026-03-12: 1 releases — AuthProxy 1</title></rect>
 <rect x="154" y="56" width="11" height="11" rx="2" fill="#248557"><title>2026-03-13: 13 releases — Components 12, Templates 1</title></rect>
 <rect x="154" y="70" width="11" height="11" rx="2" fill="#83cfa0"><title>2026-03-14: 2 releases — Components 2</title></rect>
 <rect x="154" y="84" width="11" height="11" rx="2" fill="#83cfa0"><title>2026-03-15: 1 releases — AuthProxy 1</title></rect>
 <rect x="168" y="0" width="11" height="11" rx="2" fill="#83cfa0"><title>2026-03-16: 1 releases — Arc 1</title></rect>
-<rect x="168" y="14" width="11" height="11" rx="2" fill="#45ac78"><title>2026-03-17: 3 releases — Chronicle 2, Arc 1</title></rect>
+<rect x="168" y="14" width="11" height="11" rx="2" fill="#83cfa0"><title>2026-03-17: 1 releases — Arc 1</title></rect>
 <rect x="168" y="28" width="11" height="11" rx="2" fill="#45ac78"><title>2026-03-18: 8 releases — Arc 5, Components 2, Templates 1</title></rect>
-<rect x="168" y="42" width="11" height="11" rx="2" fill="#45ac78"><title>2026-03-19: 3 releases — Chronicle 2, Arc 1</title></rect>
+<rect x="168" y="42" width="11" height="11" rx="2" fill="#83cfa0"><title>2026-03-19: 1 releases — Arc 1</title></rect>
 <rect x="168" y="56" width="11" height="11" rx="2" fill="#45ac78"><title>2026-03-20: 4 releases — Chronicle 4</title></rect>
 <rect x="168" y="70" width="11" height="11" rx="2" fill="#88909633"><title>2026-03-21: 0 releases</title></rect>
 <rect x="168" y="84" width="11" height="11" rx="2" fill="#83cfa0"><title>2026-03-22: 1 releases — Chronicle 1</title></rect>
@@ -290,7 +289,7 @@
 <rect x="560" y="84" width="11" height="11" rx="2" fill="#248557"><title>2026-10-04: 17 releases — Screenplay 7, Arc 2, Chronicle 2 and 4 more repositories</title></rect>
 <rect x="574" y="0" width="11" height="11" rx="2" fill="#248557"><title>2026-10-05: 23 releases — Fundamentals 8, Screenplay 7, Chronicle 4 and 3 more repositories</title></rect>
 <rect x="574" y="14" width="11" height="11" rx="2" fill="#17623f"><title>2026-10-06: 59 releases — AI 14, Screenplay 8, Chronicle.Go 7 and 12 more repositories</title></rect>
-<rect x="574" y="28" width="11" height="11" rx="2" fill="#17623f"><title>2026-10-07: 37 releases — Screenplay 17, Chronicle 5, cli 5 and 4 more repositories</title></rect>
+<rect x="574" y="28" width="11" height="11" rx="2" fill="#248557"><title>2026-10-07: 37 releases — Screenplay 17, Chronicle 5, cli 5 and 4 more repositories</title></rect>
 <rect x="574" y="42" width="11" height="11" rx="2" fill="#17623f"><title>2026-10-08: 88 releases — Screenplay 34, Stage 22, Arc 11 and 6 more repositories</title></rect>
 <rect x="574" y="56" width="11" height="11" rx="2" fill="#17623f"><title>2026-10-09: 82 releases — Stage 23, Screenplay 21, Chronicle 12 and 7 more repositories</title></rect>
 <rect x="574" y="70" width="11" height="11" rx="2" fill="#17623f"><title>2026-10-10: 73 releases — Screenplay 15, Stage 12, cli 11 and 10 more repositories</title></rect>
@@ -314,14 +313,14 @@
 <rect x="616" y="28" width="11" height="11" rx="2" fill="#248557"><title>2026-10-28: 19 releases — cli 6, Stage 4, Stage.Axon 3 and 4 more repositories</title></rect>
 <rect x="616" y="42" width="11" height="11" rx="2" fill="#17623f"><title>2026-10-29: 44 releases — Chronicle 10, AuthProxy 6, cli 5 and 14 more repositories</title></rect>
 <rect x="616" y="56" width="11" height="11" rx="2" fill="#248557"><title>2026-10-30: 22 releases — Arc 7, AuthProxy 6, Screenplay 3 and 5 more repositories</title></rect>
-<rect x="616" y="70" width="11" height="11" rx="2" fill="#17623f"><title>2026-10-31: 36 releases — Prompter 10, Showrunner 9, Chronicle 5 and 7 more repositories</title></rect>
+<rect x="616" y="70" width="11" height="11" rx="2" fill="#248557"><title>2026-10-31: 36 releases — Prompter 10, Showrunner 9, Chronicle 5 and 7 more repositories</title></rect>
 <rect x="616" y="84" width="11" height="11" rx="2" fill="#17623f"><title>2026-11-01: 46 releases — Arc 7, Prompter 7, cli 6 and 11 more repositories</title></rect>
 <rect x="630" y="0" width="11" height="11" rx="2" fill="#248557"><title>2026-11-02: 28 releases — Arc 6, Prompter 5, Stage 3 and 11 more repositories</title></rect>
 <rect x="630" y="14" width="11" height="11" rx="2" fill="#17623f"><title>2026-11-03: 42 releases — Chronicle 8, Prompter 6, Arc 4 and 10 more repositories</title></rect>
 <rect x="630" y="28" width="11" height="11" rx="2" fill="#17623f"><title>2026-11-04: 68 releases — AI 11, Prompter 9, Arc 7 and 20 more repositories</title></rect>
 <rect x="630" y="42" width="11" height="11" rx="2" fill="#17623f"><title>2026-11-05: 41 releases — DirectPublic 9, Chronicle 6, AI 5 and 13 more repositories</title></rect>
 <rect x="630" y="56" width="11" height="11" rx="2" fill="#17623f"><title>2026-11-06: 38 releases — DirectPublic 13, Chronicle 10, Arc 4 and 5 more repositories</title></rect>
-<rect x="630" y="70" width="11" height="11" rx="2" fill="#17623f"><title>2026-11-07: 36 releases — Arc 9, Chronicle 9, DirectPublic 7 and 6 more repositories</title></rect>
+<rect x="630" y="70" width="11" height="11" rx="2" fill="#248557"><title>2026-11-07: 36 releases — Arc 9, Chronicle 9, DirectPublic 7 and 6 more repositories</title></rect>
 <rect x="630" y="84" width="11" height="11" rx="2" fill="#17623f"><title>2026-11-08: 53 releases — DirectPublic 13, Chronicle 8, AuthProxy 7 and 10 more repositories</title></rect>
 <rect x="644" y="0" width="11" height="11" rx="2" fill="#17623f"><title>2026-11-09: 56 releases — AI 10, Arc 8, Chronicle 7 and 11 more repositories</title></rect>
 <rect x="644" y="14" width="11" height="11" rx="2" fill="#17623f"><title>2026-11-10: 79 releases — AI 13, DirectPublic 11, Chronicle 9 and 22 more repositories</title></rect>
@@ -365,7 +364,8 @@
 <rect x="714" y="56" width="11" height="11" rx="2" fill="#248557"><title>2026-12-18: 20 releases — AI 2, Scene 2, Arc 1 and 15 more repositories</title></rect>
 <rect x="714" y="70" width="11" height="11" rx="2" fill="#17623f"><title>2026-12-19: 52 releases — DirectPublic 13, Showrunner 5, Screenplay 4 and 18 more repositories</title></rect>
 <rect x="714" y="84" width="11" height="11" rx="2" fill="#17623f"><title>2026-12-20: 58 releases — DirectPublic 8, Arc 7, Chronicle.TypeScript 6 and 18 more repositories</title></rect>
-<rect x="728" y="0" width="11" height="11" rx="2" fill="#17623f"><title>2026-12-21: 72 releases — AI 13, Chronicle.TypeScript 11, DirectPublic 7 and 19 more repositories</title></rect>
+<rect x="728" y="0" width="11" height="11" rx="2" fill="#17623f"><title>2026-12-21: 128 releases — AI 32, DirectPublic 14, Chronicle.TypeScript 11 and 20 more repositories</title></rect>
+<rect x="728" y="14" width="11" height="11" rx="2" fill="#248557"><title>2026-12-22: 20 releases — Screenplay.Generation 3, Arc 2, Chronicle.Go 2 and 11 more repositories</title></rect>
 <g font-family="system-ui, sans-serif" font-size="10" fill="#808080"><text x="0" y="123">Daily releases · UTC · Monday–Sunday</text><text x="577" y="123">Less</text><text x="708" y="123">More</text></g>
 <rect x="609" y="113" width="11" height="11" rx="2" fill="#88909633"/>
 <rect x="627" y="113" width="11" height="11" rx="2" fill="#83cfa0"/>
