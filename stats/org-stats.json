@@ -1,26 +1,26 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T04:32:06.993Z",
+  "generatedAt": "2026-12-30T04:22:37.004Z",
   "organization": "Cratis",
   "scope": "public, non-archived, non-fork repositories",
   "repositoryCount": 64,
   "releases": {
-    "last7Days": 337,
-    "last30Days": 1775,
-    "last90Days": 5015,
-    "last365Days": 6969,
-    "allTime": 7100,
-    "averagePerDayLast30Days": 59.2,
+    "last7Days": 326,
+    "last30Days": 1755,
+    "last90Days": 4997,
+    "last365Days": 7010,
+    "allTime": 7135,
+    "averagePerDayLast30Days": 58.5,
     "last365DaysByKind": {
       "major": 96,
-      "minor": 3442,
-      "patch": 3309,
+      "minor": 3463,
+      "patch": 3329,
       "prerelease": 74
     },
     "last7DaysByKind": {
-      "major": 2,
-      "minor": 154,
-      "patch": 181,
+      "major": 1,
+      "minor": 147,
+      "patch": 178,
       "prerelease": 0
     },
     "busiestDay": {
@@ -28,26 +28,46 @@
       "count": 136
     },
     "streak": {
-      "currentDays": 147,
-      "longestDays": 147,
-      "longestEndedOn": "2026-12-29"
+      "currentDays": 148,
+      "longestDays": 148,
+      "longestEndedOn": "2026-12-30"
     }
   },
   "mergedPullRequests": {
-    "last7Days": 379,
-    "last30Days": 2266,
-    "last365Days": 12067,
+    "last7Days": 371,
+    "last30Days": 2001,
+    "last365Days": 12111,
     "dependencyUpdatesLast7Days": 0
   },
   "issues": {
-    "openedLast7Days": 524,
-    "closedLast7Days": 377,
-    "closedLast30Days": 2121,
-    "closedLast365Days": 10027
+    "openedLast7Days": 443,
+    "closedLast7Days": 357,
+    "closedLast30Days": 2052,
+    "closedLast365Days": 10060
   },
   "contributors": {
-    "activeLast30Days": 4,
+    "activeLast30Days": 6,
     "firstTime": [
+      {
+        "login": "Abdelrahmanwesam-gad",
+        "name": "Abdelrahmanwesam-gad",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/103540852?v=4",
+        "profileUrl": "https://github.com/Abdelrahmanwesam-gad",
+        "firstMergedAt": "2026-12-29T14:19:00Z",
+        "repository": "Chronicle",
+        "pullRequestUrl": "https://github.com/Cratis/Chronicle/pull/7248",
+        "pullRequestTitle": "Return null for a reducer session read of a key with no events"
+      },
+      {
+        "login": "deiniellecruz",
+        "name": "deiniellecruz",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/94614703?v=4",
+        "profileUrl": "https://github.com/deiniellecruz",
+        "firstMergedAt": "2026-12-29T13:38:32Z",
+        "repository": "Chronicle.TypeScript",
+        "pullRequestUrl": "https://github.com/Cratis/Chronicle.TypeScript/pull/472",
+        "pullRequestTitle": "fix(schemas,reducers): reject native Map in JsonSchemaGenerator and ReductionOutcome"
+      },
       {
         "login": "NatElkins",
         "name": "Nat Elkins",
@@ -71,11 +91,6 @@
     ]
   },
   "daily": [
-    {
-      "date": "2025-12-30",
-      "releases": 0,
-      "repositories": []
-    },
     {
       "date": "2025-12-31",
       "releases": 0,
@@ -1084,15 +1099,11 @@
     },
     {
       "date": "2026-04-17",
-      "releases": 3,
+      "releases": 2,
       "repositories": [
         {
           "name": "Arc",
           "releases": 2
-        },
-        {
-          "name": "Chronicle",
-          "releases": 1
         }
       ]
     },
@@ -1108,7 +1119,7 @@
     },
     {
       "date": "2026-04-19",
-      "releases": 10,
+      "releases": 8,
       "repositories": [
         {
           "name": "Arc",
@@ -1119,10 +1130,6 @@
           "releases": 3
         },
         {
-          "name": "Chronicle",
-          "releases": 2
-        },
-        {
           "name": "Components",
           "releases": 2
         }
@@ -1130,14 +1137,14 @@
     },
     {
       "date": "2026-04-20",
-      "releases": 9,
+      "releases": 7,
       "repositories": [
         {
-          "name": "Chronicle",
-          "releases": 5
+          "name": "AuthProxy",
+          "releases": 3
         },
         {
-          "name": "AuthProxy",
+          "name": "Chronicle",
           "releases": 3
         },
         {
@@ -9952,18 +9959,66 @@
     },
     {
       "date": "2026-12-29",
-      "releases": 9,
+      "releases": 53,
       "repositories": [
+        {
+          "name": "Arc",
+          "releases": 7
+        },
+        {
+          "name": "Showrunner",
+          "releases": 6
+        },
+        {
+          "name": "Chronicle.TypeScript",
+          "releases": 5
+        },
+        {
+          "name": "Chronicle",
+          "releases": 4
+        },
+        {
+          "name": "Chronicle.Elixir",
+          "releases": 4
+        },
+        {
+          "name": "Chronicle.Kotlin",
+          "releases": 4
+        },
+        {
+          "name": "DirectPublic",
+          "releases": 4
+        },
+        {
+          "name": "Stage",
+          "releases": 4
+        },
+        {
+          "name": "Chronicle.Go",
+          "releases": 3
+        },
+        {
+          "name": "Chronicle.Python",
+          "releases": 3
+        },
         {
           "name": "Screenplay",
           "releases": 2
         },
         {
-          "name": "Arc",
+          "name": "Screenplay.CritterStack",
+          "releases": 2
+        },
+        {
+          "name": "AI",
           "releases": 1
         },
         {
-          "name": "Chronicle",
+          "name": "Arc.Elixir",
+          "releases": 1
+        },
+        {
+          "name": "Choreography",
           "releases": 1
         },
         {
@@ -9973,18 +10028,16 @@
         {
           "name": "Fundamentals",
           "releases": 1
-        },
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "releases": 2,
+      "repositories": [
         {
-          "name": "Screenplay.CritterStack",
-          "releases": 1
-        },
-        {
-          "name": "Showrunner",
-          "releases": 1
-        },
-        {
-          "name": "Stage",
-          "releases": 1
+          "name": "Chronicle",
+          "releases": 2
         }
       ]
     }
@@ -9992,35 +10045,35 @@
   "releasesThisWeek": [
     {
       "name": "DirectPublic",
-      "releases": 63
+      "releases": 58
     },
     {
       "name": "Chronicle",
-      "releases": 40
+      "releases": 38
     },
     {
       "name": "Arc",
-      "releases": 35
+      "releases": 36
     },
     {
       "name": "Stage",
-      "releases": 33
+      "releases": 30
     },
     {
-      "name": "Screenplay",
-      "releases": 25
+      "name": "Showrunner",
+      "releases": 23
     }
   ],
   "deliveryLeadTime": {
     "windowDays": 30,
-    "matchedReleases": 1547,
+    "matchedReleases": 1524,
     "mergeToRelease": {
       "medianMinutes": 0.6,
-      "p90Minutes": 13.3
+      "p90Minutes": 12.9
     },
     "openedToRelease": {
       "medianMinutes": 31.1,
-      "p90Minutes": 239
+      "p90Minutes": 234.2
     }
   },
   "weekly": [
@@ -10116,13 +10169,13 @@
     },
     {
       "weekStart": "2026-04-13",
-      "releases": 29,
+      "releases": 26,
       "mergedPullRequests": 133,
       "issuesClosed": 11
     },
     {
       "weekStart": "2026-04-20",
-      "releases": 22,
+      "releases": 20,
       "mergedPullRequests": 28,
       "issuesClosed": 5
     },
@@ -10338,9 +10391,9 @@
     },
     {
       "weekStart": "2026-12-28",
-      "releases": 66,
-      "mergedPullRequests": 63,
-      "issuesClosed": 50
+      "releases": 112,
+      "mergedPullRequests": 109,
+      "issuesClosed": 83
     }
   ],
   "monthly": [
@@ -10367,7 +10420,7 @@
     },
     {
       "month": "2026-04",
-      "releases": 110,
+      "releases": 105,
       "mergedPullRequests": 379,
       "issuesOpened": 56,
       "issuesClosed": 48
@@ -10423,70 +10476,70 @@
     },
     {
       "month": "2026-12",
-      "releases": 1709,
-      "mergedPullRequests": 1955,
-      "issuesOpened": 2247,
-      "issuesClosed": 2019
+      "releases": 1755,
+      "mergedPullRequests": 2001,
+      "issuesOpened": 2277,
+      "issuesClosed": 2052
     }
   ],
   "repositories": [
     {
       "name": "DirectPublic",
       "url": "https://github.com/Cratis/DirectPublic",
-      "releasesLast30Days": 257,
-      "releasesLast365Days": 455,
+      "releasesLast30Days": 247,
+      "releasesLast365Days": 459,
       "latestRelease": {
-        "tag": "v3.285.2",
-        "url": "https://github.com/Cratis/DirectPublic/releases/tag/v3.285.2",
-        "publishedAt": "2026-12-28T23:43:18Z",
+        "tag": "v3.285.9",
+        "url": "https://github.com/Cratis/DirectPublic/releases/tag/v3.285.9",
+        "publishedAt": "2026-12-29T12:10:25Z",
         "kind": "patch"
       }
     },
     {
       "name": "Chronicle",
       "url": "https://github.com/Cratis/Chronicle",
-      "releasesLast30Days": 226,
+      "releasesLast30Days": 224,
       "releasesLast365Days": 1000,
       "latestRelease": {
-        "tag": "v19.280.3",
-        "url": "https://github.com/Cratis/Chronicle/releases/tag/v19.280.3",
-        "publishedAt": "2026-12-29T00:32:06Z",
+        "tag": "v19.281.4",
+        "url": "https://github.com/Cratis/Chronicle/releases/tag/v19.281.4",
+        "publishedAt": "2026-12-30T00:27:57Z",
         "kind": "patch"
       }
     },
     {
       "name": "Arc",
       "url": "https://github.com/Cratis/Arc",
-      "releasesLast30Days": 163,
-      "releasesLast365Days": 959,
+      "releasesLast30Days": 169,
+      "releasesLast365Days": 965,
       "latestRelease": {
-        "tag": "v25.93.1",
-        "url": "https://github.com/Cratis/Arc/releases/tag/v25.93.1",
-        "publishedAt": "2026-12-29T03:39:12Z",
+        "tag": "v25.94.2",
+        "url": "https://github.com/Cratis/Arc/releases/tag/v25.94.2",
+        "publishedAt": "2026-12-29T20:53:14Z",
         "kind": "patch"
       }
     },
     {
       "name": "AI",
       "url": "https://github.com/Cratis/AI",
-      "releasesLast30Days": 158,
-      "releasesLast365Days": 642,
+      "releasesLast30Days": 153,
+      "releasesLast365Days": 643,
       "latestRelease": {
-        "tag": "v8.69.0",
-        "url": "https://github.com/Cratis/AI/releases/tag/v8.69.0",
-        "publishedAt": "2026-12-28T21:45:13Z",
+        "tag": "v8.70.0",
+        "url": "https://github.com/Cratis/AI/releases/tag/v8.70.0",
+        "publishedAt": "2026-12-29T15:36:15Z",
         "kind": "minor"
       }
     },
     {
       "name": "Stage",
       "url": "https://github.com/Cratis/Stage",
-      "releasesLast30Days": 150,
-      "releasesLast365Days": 617,
+      "releasesLast30Days": 153,
+      "releasesLast365Days": 620,
       "latestRelease": {
-        "tag": "v6.105.1",
-        "url": "https://github.com/Cratis/Stage/releases/tag/v6.105.1",
-        "publishedAt": "2026-12-29T03:25:54Z",
+        "tag": "v6.105.4",
+        "url": "https://github.com/Cratis/Stage/releases/tag/v6.105.4",
+        "publishedAt": "2026-12-29T10:24:49Z",
         "kind": "patch"
       }
     },
@@ -10505,19 +10558,19 @@
     {
       "name": "Showrunner",
       "url": "https://github.com/Cratis/Showrunner",
-      "releasesLast30Days": 92,
-      "releasesLast365Days": 166,
+      "releasesLast30Days": 95,
+      "releasesLast365Days": 171,
       "latestRelease": {
-        "tag": "v5.31.2",
-        "url": "https://github.com/Cratis/Showrunner/releases/tag/v5.31.2",
-        "publishedAt": "2026-12-29T03:36:36Z",
-        "kind": "patch"
+        "tag": "v5.36.0",
+        "url": "https://github.com/Cratis/Showrunner/releases/tag/v5.36.0",
+        "publishedAt": "2026-12-29T23:41:57Z",
+        "kind": "minor"
       }
     },
     {
       "name": "cli",
       "url": "https://github.com/Cratis/cli",
-      "releasesLast30Days": 87,
+      "releasesLast30Days": 71,
       "releasesLast365Days": 407,
       "latestRelease": {
         "tag": "v3.195.1",
@@ -10529,19 +10582,19 @@
     {
       "name": "Chronicle.TypeScript",
       "url": "https://github.com/Cratis/Chronicle.TypeScript",
-      "releasesLast30Days": 56,
-      "releasesLast365Days": 195,
+      "releasesLast30Days": 55,
+      "releasesLast365Days": 200,
       "latestRelease": {
-        "tag": "v6.113.0",
-        "url": "https://github.com/Cratis/Chronicle.TypeScript/releases/tag/v6.113.0",
-        "publishedAt": "2026-12-28T20:38:24Z",
+        "tag": "v6.116.0",
+        "url": "https://github.com/Cratis/Chronicle.TypeScript/releases/tag/v6.116.0",
+        "publishedAt": "2026-12-29T14:51:37Z",
         "kind": "minor"
       }
     },
     {
       "name": "Components",
       "url": "https://github.com/Cratis/Components",
-      "releasesLast30Days": 48,
+      "releasesLast30Days": 44,
       "releasesLast365Days": 282,
       "latestRelease": {
         "tag": "v4.87.0",
@@ -10553,7 +10606,7 @@
     {
       "name": "Identity",
       "url": "https://github.com/Cratis/Identity",
-      "releasesLast30Days": 42,
+      "releasesLast30Days": 38,
       "releasesLast365Days": 61,
       "latestRelease": {
         "tag": "v2.5.1",
@@ -10565,31 +10618,31 @@
     {
       "name": "Chronicle.Go",
       "url": "https://github.com/Cratis/Chronicle.Go",
-      "releasesLast30Days": 33,
-      "releasesLast365Days": 70,
+      "releasesLast30Days": 36,
+      "releasesLast365Days": 73,
       "latestRelease": {
-        "tag": "v0.51.0",
-        "url": "https://github.com/Cratis/Chronicle.Go/releases/tag/v0.51.0",
-        "publishedAt": "2026-12-28T21:12:51Z",
-        "kind": "minor"
+        "tag": "v0.53.1",
+        "url": "https://github.com/Cratis/Chronicle.Go/releases/tag/v0.53.1",
+        "publishedAt": "2026-12-29T15:17:06Z",
+        "kind": "patch"
       }
     },
     {
       "name": "Screenplay.CritterStack",
       "url": "https://github.com/Cratis/Screenplay.CritterStack",
-      "releasesLast30Days": 31,
-      "releasesLast365Days": 71,
+      "releasesLast30Days": 32,
+      "releasesLast365Days": 72,
       "latestRelease": {
-        "tag": "v0.44.2",
-        "url": "https://github.com/Cratis/Screenplay.CritterStack/releases/tag/v0.44.2",
-        "publishedAt": "2026-12-29T01:49:14Z",
+        "tag": "v0.44.3",
+        "url": "https://github.com/Cratis/Screenplay.CritterStack/releases/tag/v0.44.3",
+        "publishedAt": "2026-12-29T13:36:42Z",
         "kind": "patch"
       }
     },
     {
       "name": "AuthProxy",
       "url": "https://github.com/Cratis/AuthProxy",
-      "releasesLast30Days": 30,
+      "releasesLast30Days": 29,
       "releasesLast365Days": 180,
       "latestRelease": {
         "tag": "v4.0.0",
@@ -10601,25 +10654,37 @@
     {
       "name": "Arc.Elixir",
       "url": "https://github.com/Cratis/Arc.Elixir",
-      "releasesLast30Days": 27,
-      "releasesLast365Days": 48,
+      "releasesLast30Days": 28,
+      "releasesLast365Days": 49,
       "latestRelease": {
-        "tag": "v2.18.5",
-        "url": "https://github.com/Cratis/Arc.Elixir/releases/tag/v2.18.5",
-        "publishedAt": "2026-12-25T11:20:58Z",
+        "tag": "v2.18.6",
+        "url": "https://github.com/Cratis/Arc.Elixir/releases/tag/v2.18.6",
+        "publishedAt": "2026-12-29T14:25:49Z",
         "kind": "patch"
       }
     },
     {
       "name": "Chronicle.Elixir",
       "url": "https://github.com/Cratis/Chronicle.Elixir",
-      "releasesLast30Days": 24,
-      "releasesLast365Days": 91,
+      "releasesLast30Days": 28,
+      "releasesLast365Days": 95,
       "latestRelease": {
-        "tag": "v5.10.0",
-        "url": "https://github.com/Cratis/Chronicle.Elixir/releases/tag/v5.10.0",
-        "publishedAt": "2026-12-28T20:38:25Z",
-        "kind": "minor"
+        "tag": "v5.12.1",
+        "url": "https://github.com/Cratis/Chronicle.Elixir/releases/tag/v5.12.1",
+        "publishedAt": "2026-12-29T15:16:05Z",
+        "kind": "patch"
+      }
+    },
+    {
+      "name": "Chronicle.Kotlin",
+      "url": "https://github.com/Cratis/Chronicle.Kotlin",
+      "releasesLast30Days": 24,
+      "releasesLast365Days": 85,
+      "latestRelease": {
+        "tag": "v7.27.1",
+        "url": "https://github.com/Cratis/Chronicle.Kotlin/releases/tag/v7.27.1",
+        "publishedAt": "2026-12-29T14:51:51Z",
+        "kind": "patch"
       }
     },
     {
@@ -10671,18 +10736,6 @@
       }
     },
     {
-      "name": "Chronicle.Kotlin",
-      "url": "https://github.com/Cratis/Chronicle.Kotlin",
-      "releasesLast30Days": 20,
-      "releasesLast365Days": 81,
-      "latestRelease": {
-        "tag": "v7.24.1",
-        "url": "https://github.com/Cratis/Chronicle.Kotlin/releases/tag/v7.24.1",
-        "publishedAt": "2026-12-28T22:15:17Z",
-        "kind": "patch"
-      }
-    },
-    {
       "name": "Screenplay.Generation",
       "url": "https://github.com/Cratis/Screenplay.Generation",
       "releasesLast30Days": 20,
@@ -10721,37 +10774,37 @@
     {
       "name": "Choreography",
       "url": "https://github.com/Cratis/Choreography",
-      "releasesLast30Days": 16,
-      "releasesLast365Days": 118,
+      "releasesLast30Days": 17,
+      "releasesLast365Days": 119,
       "latestRelease": {
-        "tag": "v2.25.0",
-        "url": "https://github.com/Cratis/Choreography/releases/tag/v2.25.0",
-        "publishedAt": "2026-12-22T08:43:00Z",
-        "kind": "minor"
-      }
-    },
-    {
-      "name": "Fundamentals",
-      "url": "https://github.com/Cratis/Fundamentals",
-      "releasesLast30Days": 15,
-      "releasesLast365Days": 137,
-      "latestRelease": {
-        "tag": "v7.42.0",
-        "url": "https://github.com/Cratis/Fundamentals/releases/tag/v7.42.0",
-        "publishedAt": "2026-12-29T01:29:43Z",
+        "tag": "v2.26.0",
+        "url": "https://github.com/Cratis/Choreography/releases/tag/v2.26.0",
+        "publishedAt": "2026-12-29T08:24:24Z",
         "kind": "minor"
       }
     },
     {
       "name": "release-action",
       "url": "https://github.com/Cratis/release-action",
-      "releasesLast30Days": 14,
+      "releasesLast30Days": 13,
       "releasesLast365Days": 27,
       "latestRelease": {
         "tag": "v1.10.3",
         "url": "https://github.com/Cratis/release-action/releases/tag/v1.10.3",
         "publishedAt": "2026-12-24T05:32:25Z",
         "kind": "patch"
+      }
+    },
+    {
+      "name": "Fundamentals",
+      "url": "https://github.com/Cratis/Fundamentals",
+      "releasesLast30Days": 10,
+      "releasesLast365Days": 137,
+      "latestRelease": {
+        "tag": "v7.42.0",
+        "url": "https://github.com/Cratis/Fundamentals/releases/tag/v7.42.0",
+        "publishedAt": "2026-12-29T01:29:43Z",
+        "kind": "minor"
       }
     },
     {
@@ -10781,13 +10834,13 @@
     {
       "name": "Chronicle.Python",
       "url": "https://github.com/Cratis/Chronicle.Python",
-      "releasesLast30Days": 3,
-      "releasesLast365Days": 3,
+      "releasesLast30Days": 6,
+      "releasesLast365Days": 6,
       "latestRelease": {
-        "tag": "v1.2.0",
-        "url": "https://github.com/Cratis/Chronicle.Python/releases/tag/v1.2.0",
-        "publishedAt": "2026-12-28T20:38:37Z",
-        "kind": "minor"
+        "tag": "v1.4.1",
+        "url": "https://github.com/Cratis/Chronicle.Python/releases/tag/v1.4.1",
+        "publishedAt": "2026-12-29T14:51:57Z",
+        "kind": "patch"
       }
     },
     {
@@ -11032,7 +11085,7 @@
       {
         "id": "releases-all-time-1000",
         "label": "1,000 releases",
-        "reachedOn": "2026-08-05"
+        "reachedOn": "2026-08-06"
       },
       {
         "id": "streak-30",
@@ -11044,12 +11097,12 @@
       {
         "id": "releases-all-time-7500",
         "label": "7,500 releases",
-        "remaining": 400
+        "remaining": 365
       },
       {
         "id": "streak-150",
         "label": "150-day release streak",
-        "remaining": 3
+        "remaining": 2
       }
     ]
   }
