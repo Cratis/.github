@@ -1,7 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 742 136" role="img" aria-labelledby="title description">
 <title id="title">Cratis daily releases</title>
 <desc id="description">53 weeks of daily releases. Weeks start Monday. Darker green means more releases.</desc>
-<rect x="0" y="56" width="11" height="11" rx="2" fill="#45ac78"><title>2026-01-02: 3 releases — Arc 2, Fundamentals 1</title></rect>
 <rect x="0" y="70" width="11" height="11" rx="2" fill="#83cfa0"><title>2026-01-03: 1 releases — Arc 1</title></rect>
 <rect x="0" y="84" width="11" height="11" rx="2" fill="#83cfa0"><title>2026-01-04: 1 releases — Arc 1</title></rect>
 <rect x="14" y="0" width="11" height="11" rx="2" fill="#83cfa0"><title>2026-01-05: 1 releases — Arc 1</title></rect>
@@ -365,7 +364,8 @@
 <rect x="728" y="14" width="11" height="11" rx="2" fill="#17623f"><title>2026-12-29: 53 releases — Arc 7, Showrunner 6, Chronicle.TypeScript 5 and 14 more repositories</title></rect>
 <rect x="728" y="28" width="11" height="11" rx="2" fill="#17623f"><title>2026-12-30: 40 releases — DirectPublic 13, Chronicle 5, Identity 4 and 12 more repositories</title></rect>
 <rect x="728" y="42" width="11" height="11" rx="2" fill="#248557"><title>2026-12-31: 24 releases — DirectPublic 7, AI 5, Chronicle 4 and 5 more repositories</title></rect>
-<rect x="728" y="56" width="11" height="11" rx="2" fill="#45ac78"><title>2027-01-01: 3 releases — Identity 3</title></rect>
+<rect x="728" y="56" width="11" height="11" rx="2" fill="#248557"><title>2027-01-01: 31 releases — Identity 12, DirectPublic 9, Showrunner 4 and 3 more repositories</title></rect>
+<rect x="728" y="70" width="11" height="11" rx="2" fill="#83cfa0"><title>2027-01-02: 2 releases — cli 1, Stage 1</title></rect>
 <g font-family="system-ui, sans-serif" font-size="10" fill="#808080"><text x="0" y="123">Daily releases · UTC · Monday–Sunday</text><text x="577" y="123">Less</text><text x="708" y="123">More</text></g>
 <rect x="609" y="113" width="11" height="11" rx="2" fill="#88909633"/>
 <rect x="627" y="113" width="11" height="11" rx="2" fill="#83cfa0"/>
